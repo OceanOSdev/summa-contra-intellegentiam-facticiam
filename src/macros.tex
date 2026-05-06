@@ -1,0 +1,51 @@
+% ------------------------------------------------------------
+% General project macros
+% ------------------------------------------------------------
+
+\newcommand{\BookTitle}{Summa Contra Intellegentiam Facticiam}
+\newcommand{\BookSubtitle}{A Scholastic Inquiry into Artificial Intelligence and the Human Intellect}
+
+% ------------------------------------------------------------
+% Scholastic article headings
+% ------------------------------------------------------------
+
+\newcommand{\articlequestion}[2]{
+  \section[#1]{#1\\\large #2}
+}
+
+\newcommand{\objection}[1]{\textbf{Objection #1.}}
+\newcommand{\sedcontra}{\textbf{On the contrary.}}
+\newcommand{\respondeo}{\textbf{I answer that.}}
+\newcommand{\reply}[1]{\textbf{Reply to Objection #1.}}
+
+% Latin versions, for later.
+\newcommand{\latinobjection}[1]{\textbf{Obiectio #1.}}
+\newcommand{\latinsedcontra}{\textbf{Sed contra.}}
+\newcommand{\latinrespondeo}{\textbf{Respondeo dicendum quod.}}
+\newcommand{\latinreply}[1]{\textbf{Ad #1 dicendum quod.}}
+
+% ------------------------------------------------------------
+% Side-by-side article environment
+% ------------------------------------------------------------
+%
+% paracol creates two columns that can be switched manually.
+%
+% For now, we can put placeholder Latin in the left column and
+% English draft text in the right column.
+%
+% Later, when the Latin translation is complete, this same structure
+% will support a real bilingual edition.
+
+\newenvironment{bilingualarticle}
+  {\begin{paracol}{2}}
+  {\end{paracol}}
+
+\newcommand{\latincolumn}[1]{
+  \switchcolumn[0]
+  #1
+}
+
+\newcommand{\englishcolumn}[1]{
+  \switchcolumn[1]
+  #1
+}

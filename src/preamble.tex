@@ -1,0 +1,40 @@
+% Page layout.
+\usepackage[margin=1in]{geometry}
+
+% Better font encoding for pdflatex.
+\usepackage[T1]{fontenc}
+
+% Latin Modern font family, a cleaner default Computer Modern.
+\usepackage{lmodern}
+
+% Improves spacing and kerning.
+\usepackage{microtype}
+
+% For Latin / English side-by-side columns later.
+\usepackage{paracol}
+
+% Better control over spacing.
+\usepackage{setspace}
+
+% Customizable headings.
+\usepackage{titlesec}
+
+% Clickable table of contents and internal links.
+\usepackage{hyperref}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=black,
+  urlcolor=black,
+  citecolor=black,
+  pdftitle={Summa Contra Intellegentiam Facticiam},
+  pdfauthor={Thomas Maloney}
+}
+
+% A slightly more manuscript-like paragraph style.
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.65em}
+
+% Number sections deep enough for parts/questions/articles if desired.
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{2}
